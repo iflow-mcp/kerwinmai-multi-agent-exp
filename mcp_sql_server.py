@@ -67,6 +67,11 @@ def _execute_sqlite(sql: str) -> str:
         }, ensure_ascii=False)
         return error_output
 
-if __name__ == "__main__":
+
+def main():
+    """Main entry point for package installation"""
     mcp.run()
 
+
+if __name__ == "__main__":
+    main()

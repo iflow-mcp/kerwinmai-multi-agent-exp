@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iflow-mcp_kerwinmai-multi-agent-exp"
+version = "2.1.0"
+description = "Multi-Agent SQL Query System with MCP Support"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+    {name = "KerwinMai", email = "kerwinmai@example.com"}
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+    "langchain==0.3.27",
+    "langchain-core==0.3.79",
+    "langchain-community==0.3.31",
+    "langgraph==0.6.10",
+    "langgraph-checkpoint==2.1.2",
+    "dashscope==1.24.6",
+    "mcp==1.17.0",
+    "pyyaml==6.0.3",
+    "rich==14.2.0",
+    "flask==3.0.0",
+    "flask-cors==4.0.0",
+]
+
+[project.scripts]
+multi-agent-sql = "mcp_sql_server:main"
+
+[project.urls]
+Homepage = "https://github.com/KerwinMai/Multi-Agent-Exp"
+Repository = "https://github.com/KerwinMai/Multi-Agent-Exp"
+
+[tool.setuptools]
+package-dir = {"" = "."}
